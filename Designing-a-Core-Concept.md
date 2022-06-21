@@ -1,4 +1,4 @@
-[Source](http:/[Source](http://www.babageekgames.com/blog/2015/9/24/always-keep-the-core-close) - *All credits go to original author. Content cloned for ease of accesibility & archival purposes only. Will remove if requested.*
+[Source](http://www.babageekgames.com/blog/2015/9/24/always-keep-the-core-close) - *All credits go to original author. Content cloned for ease of accesibility & archival purposes only. Will remove if requested.*
 
 
 
