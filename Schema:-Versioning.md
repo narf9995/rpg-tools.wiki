@@ -1,5 +1,3 @@
-Branch and release maintenance for the CARPS project.
-
 ## Introduction
 
 This document provides details about CARPS releases.
